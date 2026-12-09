@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Школьный Дневник</string>
+    <string name="widget_description">Тёмный виджет со временем, погодой, расписанием, домашним заданием и средним баллом</string>
+</resources>
